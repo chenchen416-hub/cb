@@ -1,0 +1,19 @@
+- name: "成功获取第二页的用户列表"
+  request:
+    method: "GET"
+    url: "https://reqres.in/api/users"
+    params:
+      page: 2
+  validate:
+    status_code: 200
+    expected_page: 2
+
+- name: "成功获取第一页的用户列表"
+  request:
+    method: "GET"
+    url: "https://reqres.in/api/users"
+    params:
+      page: 1
+  validate:
+    status_code: 200
+    expected_page: 1

@@ -1,0 +1,1 @@
+[{"uid":"acfec883fe8311d0","name":"用例：成功获取第一页的用户列表","time":{"start":1795420331023,"stop":1795420331475,"duration":452},"status":"passed","severity":"normal"},{"uid":"b6df9ce0e5582fdf","name":"用例：成功获取第二页的用户列表","time":{"start":1795420329865,"stop":1795420331018,"duration":1153},"status":"passed","severity":"normal"}]
